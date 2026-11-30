@@ -86,4 +86,3 @@ def extract_features(waveform: np.ndarray, sample_rate: int = AUDIO_CONFIG.sampl
     if values.size != expected_count or not np.isfinite(values).all():
         raise FeatureExtractionError("Extracted features do not match the configured model input.")
     return values
-

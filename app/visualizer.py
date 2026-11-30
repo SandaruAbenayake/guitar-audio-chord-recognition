@@ -61,4 +61,3 @@ def plot_chroma(waveform: np.ndarray, sample_rate: int):
     ax.set(title="Chroma", xlabel="Time (seconds)", ylabel="Pitch class")
     fig.colorbar(image, ax=ax, label="Intensity")
     return fig
-

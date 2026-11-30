@@ -48,4 +48,3 @@ def audio_duration(waveform: np.ndarray, sample_rate: int) -> float:
     if sample_rate <= 0:
         raise ValueError("Sample rate must be greater than zero.")
     return float(np.asarray(waveform).size / sample_rate)
-

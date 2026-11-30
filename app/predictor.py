@@ -230,4 +230,3 @@ def predict_chord(features: np.ndarray, model=None, metadata: dict[str, Any] | N
         raise
     except Exception as exc:
         raise ModelError(f"Prediction failed: {exc}") from exc
-
